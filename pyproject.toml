@@ -8,8 +8,15 @@ dependencies = [
     "black>=25.9.0",
     "isort>=7.0.0",
     "langchain>=1.0.4",
+    "langchain-core>=1.9.6",
     "langchain-openai>=1.0.2",
     "langchain-tavily>=0.2.13",
+    "langsmith>=0.18.2",
     "python-dotenv>=1.2.1",
     "tavily-python>=0.7.12",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.8",
 ]
